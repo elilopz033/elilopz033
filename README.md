@@ -18,7 +18,7 @@
 
 Soy **desarrolladora Python**, con foco en **aplicaciones web (Django) y de escritorio**, apoyada en una base de **sistemas informáticos, bases de datos y análisis de datos**.
 
-Hace unos tres años di el salto a la tecnología. Desde entonces me he formado en programación y sistemas, hice précticas como **Operadora de sistemas informáticos** y trabajé como **Formadora en competencias digitales** (Fundación Cibervoluntarios), explicando IA generativa, seguridad digital, informática nivel usuario y herramientas en línea a personas de todos los niveles. Eso me ha enseñado a explicar lo técnico con claridad.
+Hace unos tres años di el salto a la tecnología. Desde entonces me he formado en programación y sistemas, hice précticas como **Operadora de sistemas informáticos** y trabajé como **Formadora** (Fundación Cibervoluntarios), explicando IA generativa, seguridad digital, informática nivel usuario y herramientas en línea a personas de todos los niveles. Eso me ha enseñado a explicar lo técnico con claridad.
 
 ---
 
