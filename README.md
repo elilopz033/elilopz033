@@ -117,7 +117,7 @@ Aplicación web para registrar, asignar y resolver incidencias técnicas, con tr
 
 ## 📫 Contacto
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-362C26?style=for-the-badge&logo=linkedin&logoColor=F79A5B)](https://www.linkedin.com/in/TU-PERFIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-362C26?style=for-the-badge&logo=linkedin&logoColor=F79A5B)](https://www.linkedin.com/in/elisa-lopez-abad)
 [![GitHub](https://img.shields.io/badge/GitHub-362C26?style=for-the-badge&logo=github&logoColor=F79A5B)](https://github.com/elilopz033)
 [![Facebook](https://img.shields.io/badge/Facebook-362C26?style=for-the-badge&logo=facebook&logoColor=F79A5B)](https://www.facebook.com/profile.php?id=61596957813697)
 
